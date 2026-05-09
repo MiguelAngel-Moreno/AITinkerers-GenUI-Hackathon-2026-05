@@ -23,9 +23,9 @@ const
   { Project constant definitions }
 
   SOpenAIModel      = 'gpt-5.4-mini';
-  SGBessHost        = 'mbp24mgl-main.local';
+  SGBessHost        = '10.211.61.2';
   //SGBessHost        = '127.0.0.1';
-  IGBessModbusPort  = 1502;
+  CGBessModbusPort  = 1502;
 
 
 type
@@ -289,7 +289,7 @@ begin
   try
     try
       LClient.Host := SGBessHost;
-      LClient.Port := IGBessModbusPort;
+      LClient.Port := CGBessModbusPort;
       LClient.ConnectTimeout := 3000;
       LClient.ReadTimeout := 3000;
       LClient.Connect;
@@ -344,7 +344,7 @@ begin
       Result := True;
     except
       on E: Exception do
-        AError := 'Unable to read G-BESS at ' + SGBessHost + ':' + IGBessModbusPort.ToString + '. ' + E.Message;
+        AError := 'Unable to read G-BESS at ' + SGBessHost + ':' + CGBessModbusPort.ToString + '. ' + E.Message;
     end;
   finally
     LClient.Free;

@@ -1,7 +1,7 @@
 object Form1: TForm1
   Left = 0
   Top = 0
-  Caption = 'Generative AI with Delphi - 004 - Multimodal AI Chat Application'
+  Caption = 'AI Tinkerers - Generative UI Hackaton - My A-HMI'
   ClientHeight = 643
   ClientWidth = 972
   FormFactor.Width = 320
@@ -80,8 +80,8 @@ object Form1: TForm1
           Size.Height = 440.000000000000000000
           Size.PlatformDefault = False
           TabOrder = 0
-          Viewport.Width = 962.000000000000000000
-          Viewport.Height = 440.000000000000000000
+          Viewport.Width = 958.000000000000000000
+          Viewport.Height = 436.000000000000000000
         end
       end
     end
