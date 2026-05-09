@@ -30,13 +30,13 @@ b) The "My A-HMI" project is a native application that requires the Delphi IDE 1
 
 ## Application Images
 
-![A-HMI showing AC input power](AI Tinkerers - Generative UI Hackaton - My A-HMI - 001.png)
+![A-HMI showing AC input power](AI-Tinkerers--Generative-UI-Hackaton--My-A-HMI--001.png)
 
-![A-HMI showing battery capacity](AI Tinkerers - Generative UI Hackaton - My A-HMI - 002.png)
+![A-HMI showing battery capacity](AI-Tinkerers--Generative-UI-Hackaton--My-A-HMI--002.png)
 
-![A-HMI showing AC output power](AI Tinkerers - Generative UI Hackaton - My A-HMI - 003.png)
+![A-HMI showing AC output power](AI-Tinkerers--Generative-UI-Hackaton--My-A-HMI--003.png)
 
-![A-HMI showing battery SOC](AI Tinkerers - Generative UI Hackaton - My A-HMI - 004.png)
+![A-HMI showing battery SOC](AI-Tinkerers--Generative-UI-Hackaton--My-A-HMI--004.png)
 
 <br>
 
